@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FixIt Benidorm</string>
+    <string name="brand_name_fixit">FixIt</string>
+    <string name="brand_name_benidorm">Benidorm</string>
+    <string name="brand_header_city_suffix">· Benidorm</string>
+    <string name="brand_tagline">Localiza desperfectos urbanos en Benidorm y sigue su resolución paso a paso</string>
+    <string name="brand_logo_content_description">Logotipo de FixIt Benidorm</string>
+    <string name="academic_disclaimer">Proyecto académico DAM · Base de datos local en el dispositivo · Aplicación no oficial del Ayuntamiento de Benidorm</string>
+
+    <string name="action_toggle_theme">Cambiar tema claro u oscuro</string>
+    <string name="header_action_filters">Filtros</string>
+    <string name="header_action_filters_active">Filtros (%1$s)</string>
+    <string name="header_action_account">Cuenta y apariencia</string>
+    <string name="header_action_appearance">Apariencia</string>
+    <string name="account_sheet_title">Cuenta y ajustes</string>
+    <string name="account_sheet_appearance_title">Apariencia de la aplicación</string>
+    <string name="account_sheet_appearance_subtitle">Elige cómo quieres ver la interfaz y el mapa</string>
+    <string name="theme_option_system">Sistema</string>
+    <string name="theme_option_light">Claro</string>
+    <string name="theme_option_dark">Oscuro</string>
+    <string name="action_logout">Cerrar sesión</string>
+
+    <string name="nav_map">Mapa</string>
+    <string name="nav_incidents">Incidencias</string>
+    <string name="nav_session_info">Mi perfil</string>
+
+    <string name="login_title">Iniciar sesión</string>
+    <string name="login_welcome">Accede con tu cuenta de vecino, técnico o administrador</string>
+    <string name="label_email">Correo electrónico</string>
+    <string name="label_password">Contraseña</string>
+    <string name="label_confirm_password">Confirmar contraseña</string>
+    <string name="label_full_name">Nombre y apellidos</string>
+    <string name="label_phone_optional">Teléfono (opcional)</string>
+    <string name="button_login">Iniciar sesión</string>
+    <string name="button_go_to_register">¿Eres vecino y no tienes cuenta? Regístrate</string>
+    <string name="button_register">Crear cuenta de vecino</string>
+    <string name="button_back_to_login">Ya tengo cuenta · Iniciar sesión</string>
+    <string name="register_title">Registro de vecino</string>
+    <string name="register_subtitle">Crea tu cuenta local para reportar incidencias urbanas y seguir su estado</string>
+
+    <string name="demo_quick_access_title">Cuentas de prueba locales (Solo visible en compilación Debug)</string>
+    <string name="demo_neighbor_chip">Vecina · Paula</string>
+    <string name="demo_technician_chip">Técnico (Javier)</string>
+    <string name="demo_admin_chip">Administrador</string>
+
+    <string name="error_required_field">Este campo es obligatorio</string>
+    <string name="error_invalid_email">Introduce un correo electrónico válido</string>
+    <string name="error_password_too_short">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="error_passwords_do_not_match">Las contraseñas no coinciden</string>
+    <string name="error_invalid_credentials">Correo electrónico o contraseña incorrectos</string>
+    <string name="error_email_already_registered">Ya existe una cuenta registrada con este correo</string>
+    <string name="error_title_length">El título debe tener entre 5 y 100 caracteres</string>
+    <string name="error_description_length">La descripción debe tener entre 10 y 1.000 caracteres</string>
+    <string name="error_select_category">Selecciona una categoría válida</string>
+    <string name="error_select_zone">Selecciona una zona de Benidorm</string>
+    <string name="error_invalid_coordinates">Selecciona una ubicación válida en el mapa de Benidorm</string>
+    <string name="error_missing_catalog_data">No hay categorías o zonas disponibles en la base de datos local para registrar la incidencia.</string>
+    <string name="error_permission_neighbor_only">Solo las cuentas con rol de Vecino pueden reportar nuevas incidencias.</string>
+    <string name="error_photo_source_unreadable">No se ha podido leer la imagen seleccionada. Comprueba el archivo.</string>
+    <string name="error_photo_unsupported_or_corrupted">El archivo no es una imagen válida o está dañado.</string>
+    <string name="error_photo_storage_failed">Error al procesar y guardar la imagen en el almacenamiento local.</string>
+    <string name="error_photo_draft_missing">No se encontró el borrador de la imagen para guardarlo.</string>
+    <string name="error_generic">No se ha podido completar la operación</string>
+
+    <string name="role_neighbor">Vecino</string>
+    <string name="role_technician">Técnico municipal</string>
+    <string name="role_admin">Administrador</string>
+
+    <string name="status_all">Todos</string>
+    <string name="status_pending">Pendiente</string>
+    <string name="status_in_review">En revisión</string>
+    <string name="status_assigned">Asignada</string>
+    <string name="status_in_progress">En proceso</string>
+    <string name="status_resolved">Resuelta</string>
+    <string name="status_rejected">Rechazada</string>
+    <string name="status_badge_format">Estado: %1$s</string>
+
+    <string name="priority_low">Prioridad Baja</string>
+    <string name="priority_medium">Prioridad Media</string>
+    <string name="priority_high">Prioridad Alta</string>
+
+    <string name="incident_category_zone_format">%1$s · %2$s (%3$s)</string>
+    <string name="incident_date_format">Fecha: %1$s</string>
+    <string name="incident_card_content_description">Incidencia: %1$s. Categoría: %2$s. Zona: %3$s. Estado: %4$s. %5$s.</string>
+
+    <string name="map_title">Mapa</string>
+    <string name="map_recenter_benidorm">Centrar vista</string>
+    <string name="map_open_list_action">Ver listado</string>
+    <string name="map_fab_report_incident">Reportar incidencia</string>
+    <string name="map_selection_mode_instruction">Selecciona en el mapa dónde ocurre el problema</string>
+    <string name="map_selected_location_title">Ubicación seleccionada</string>
+    <string name="map_relocating_location_title">Cambiar ubicación del reporte</string>
+    <string name="map_selected_location_reference">Punto seleccionado en el mapa</string>
+    <string name="map_selected_coordinates_format">Coordenadas: %1$.5f, %2$.5f</string>
+    <string name="map_selected_adjust_hint">Toca otro punto libre o arrastra el marcador para ajustar la ubicación.</string>
+    <string name="map_relocating_adjust_hint">Ajusta el marcador o cancela para conservar la ubicación anterior del borrador.</string>
+    <string name="map_action_report_here">Reportar aquí</string>
+    <string name="map_action_confirm_new_location">Usar esta ubicación</string>
+    <string name="map_action_cancel_selection">Cancelar</string>
+    <string name="map_action_cancel_relocation">Conservar anterior</string>
+    <string name="map_saved_marker_summary_close">Cerrar</string>
+    <string name="map_incident_saved_confirmation">Incidencia registrada correctamente en el mapa y el listado</string>
+    <string name="map_incident_saved_hidden_by_filter">Incidencia guardada, pero oculta por el filtro activo (%1$s)</string>
+    <string name="map_action_clear_filter_and_show">Mostrar aquí</string>
+    <string name="map_api_key_missing_title">Configuración de Google Maps pendiente</string>
+    <string name="map_api_key_missing_message">Añade MAPS_API_KEY en local.properties para cargar el mapa de Benidorm. Mientras tanto, puedes consultar todas las incidencias desde la pestaña Incidencias.</string>
+
+    <string name="create_incident_title">Reportar incidencia urbana</string>
+    <string name="create_incident_subtitle">Completa los datos del desperfecto detectado en el punto seleccionado de Benidorm</string>
+    <string name="create_incident_location_card_title">Ubicación confirmada</string>
+    <string name="create_incident_location_reference">Punto seleccionado en el mapa</string>
+    <string name="create_incident_initial_status_note">Estado inicial al guardar: Pendiente</string>
+    <string name="create_incident_action_change_location">Cambiar ubicación</string>
+    <string name="create_incident_label_title">Título de la incidencia</string>
+    <string name="create_incident_helper_title">Entre 5 y 100 caracteres (ej. Farola apagada frente al n.º 12)</string>
+    <string name="create_incident_label_category">Categoría</string>
+    <string name="create_incident_label_zone">Zona de Benidorm</string>
+    <string name="create_incident_zone_option_format">%1$s (%2$s)</string>
+    <string name="create_incident_label_priority">Prioridad estimada</string>
+    <string name="create_incident_priority_low_short">Baja</string>
+    <string name="create_incident_priority_medium_short">Media</string>
+    <string name="create_incident_priority_high_short">Alta</string>
+    <string name="create_incident_label_description">Descripción detallada</string>
+    <string name="create_incident_helper_description">Describe el desperfecto y referencias cercanas (entre 10 y 1.000 caracteres)</string>
+    <string name="create_incident_photo_section_title">Fotografía adjunta (opcional)</string>
+    <string name="create_incident_photo_section_subtitle">Añade una foto representativa del desperfecto</string>
+    <string name="create_incident_action_add_photo">Añadir fotografía</string>
+    <string name="create_incident_action_change_photo">Cambiar fotografía</string>
+    <string name="create_incident_action_remove_photo">Quitar</string>
+    <string name="create_incident_photo_preview_desc">Previsualización de la fotografía adjunta</string>
+    <string name="create_incident_photo_processing">Procesando fotografía…</string>
+    <string name="create_incident_button_save">Guardar incidencia</string>
+    <string name="create_incident_button_saving">Guardando…</string>
+    <string name="create_incident_button_cancel">Cancelar</string>
+    <string name="dialog_discard_draft_title">¿Descartar borrador de incidencia?</string>
+    <string name="dialog_discard_draft_message">Si sales ahora se descartarán los datos introducidos en el formulario y la selección temporal en el mapa.</string>
+    <string name="dialog_discard_draft_confirm">Descartar</string>
+    <string name="dialog_discard_draft_keep">Seguir editando</string>
+
+    <string name="home_greeting">Hola, %1$s</string>
+    <string name="home_neighbor_section_title">Mis incidencias reportadas</string>
+    <string name="home_technician_section_title">Incidencias asignadas y pendientes de revisión</string>
+    <string name="home_admin_section_title">Listado general de incidencias</string>
+    <string name="home_incidents_count">%1$d mostradas</string>
+    <string name="home_empty_filtered_incidents">No hay incidencias en el estado seleccionado.</string>
+    <string name="home_empty_all_incidents">Todavía no hay incidencias registradas para mostrar.</string>
+    <string name="action_clear_status_filter">Mostrar todas</string>
+    <string name="fab_new_incident">Nueva incidencia</string>
+    <string name="upcoming_create_incident_message">Formulario de nueva incidencia previsto en el bloque de creación</string>
+    <string name="upcoming_detail_incident_message">Incidencia #%1$d seleccionada (Detalle previsto en el bloque de gestión)</string>
+
+    <string name="stats_card_title">Estadísticas en base de datos local</string>
+    <string name="stats_total_label">Total</string>
+    <string name="stats_resolved_label">Resueltas</string>
+    <string name="stats_active_label">Activas</string>
+    <string name="stats_avg_time_label">Media resolución</string>
+    <string name="stats_avg_days_value">%1$.1f días</string>
+    <string name="stats_avg_none">Sin resueltas</string>
+
+    <string name="dialog_logout_title">Cerrar sesión</string>
+    <string name="dialog_logout_message">¿Seguro que quieres cerrar tu sesión actual en FixIt Benidorm?</string>
+    <string name="dialog_confirm">Cerrar sesión</string>
+    <string name="dialog_cancel">Cancelar</string>
+</resources>

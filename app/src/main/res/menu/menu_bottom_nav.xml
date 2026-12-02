@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/mapFragment"
+        android:icon="@drawable/ic_nav_map"
+        android:title="@string/nav_map" />
+
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_incidents_list"
+        android:title="@string/nav_incidents" />
+</menu>

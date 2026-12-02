@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="benidorm_sea_blue">#006494</color>
+    <color name="benidorm_on_sea_blue">#FFFFFF</color>
+    <color name="benidorm_sea_container">#CFE6F7</color>
+    <color name="benidorm_on_sea_container">#001E30</color>
+
+    <color name="benidorm_turquoise">#008B8B</color>
+    <color name="benidorm_on_turquoise">#FFFFFF</color>
+    <color name="benidorm_turquoise_container">#B4F1F1</color>
+    <color name="benidorm_on_turquoise_container">#002020</color>
+
+    <color name="benidorm_sunset_orange">#D96B27</color>
+    <color name="benidorm_on_sunset_orange">#FFFFFF</color>
+    <color name="benidorm_sunset_container">#FFDBC9</color>
+    <color name="benidorm_on_sunset_container">#331200</color>
+
+    <color name="benidorm_sand_background">#FFFBF5</color>
+    <color name="benidorm_on_sand_background">#181C1F</color>
+    <color name="benidorm_surface_white">#FFFFFF</color>
+    <color name="benidorm_sand_surface_variant">#F2E8D5</color>
+    <color name="benidorm_on_surface_variant">#41484D</color>
+    <color name="benidorm_outline">#71787E</color>
+
+    <color name="benidorm_sea_blue_dark">#89CEFF</color>
+    <color name="benidorm_on_sea_blue_dark">#00344F</color>
+    <color name="benidorm_sea_container_dark">#004B70</color>
+    <color name="benidorm_on_sea_container_dark">#CFE6F7</color>
+
+    <color name="benidorm_turquoise_dark">#5AD6D6</color>
+    <color name="benidorm_on_turquoise_dark">#003737</color>
+    <color name="benidorm_turquoise_container_dark">#004F4F</color>
+    <color name="benidorm_on_turquoise_container_dark">#B4F1F1</color>
+
+    <color name="benidorm_sunset_orange_dark">#FFB68E</color>
+    <color name="benidorm_on_sunset_orange_dark">#532200</color>
+    <color name="benidorm_sunset_container_dark">#753404</color>
+    <color name="benidorm_on_sunset_container_dark">#FFDBC9</color>
+
+    <color name="benidorm_dark_background">#0E171E</color>
+    <color name="benidorm_on_dark_background">#E1E6EB</color>
+    <color name="benidorm_dark_surface">#15222B</color>
+    <color name="benidorm_dark_surface_variant">#223340</color>
+    <color name="benidorm_on_dark_surface_variant">#C1C7CE</color>
+
+    <color name="top_app_bar_surface">#FFFFFF</color>
+    <color name="top_app_bar_on_surface">#181C1F</color>
+    <color name="top_app_bar_divider">#E6DEC8</color>
+    <color name="stat_resolved_accent">#14532D</color>
+
+    <color name="status_pending_bg">#FFF3CD</color>
+    <color name="status_pending_text">#7A5200</color>
+
+    <color name="status_in_review_bg">#E0F2FE</color>
+    <color name="status_in_review_text">#035388</color>
+
+    <color name="status_assigned_bg">#EDE9FE</color>
+    <color name="status_assigned_text">#5B21B6</color>
+
+    <color name="status_in_progress_bg">#CCFBF1</color>
+    <color name="status_in_progress_text">#0F534F</color>
+
+    <color name="status_resolved_bg">#DCFCE7</color>
+    <color name="status_resolved_text">#14532D</color>
+
+    <color name="status_rejected_bg">#FEE2E2</color>
+    <color name="status_rejected_text">#7F1D1D</color>
+
+    <color name="priority_low_bg">#E5E7EB</color>
+    <color name="priority_low_text">#374151</color>
+
+    <color name="priority_medium_bg">#FFEDD5</color>
+    <color name="priority_medium_text">#9A3412</color>
+
+    <color name="priority_high_bg">#FECACA</color>
+    <color name="priority_high_text">#991B1B</color>
+</resources>

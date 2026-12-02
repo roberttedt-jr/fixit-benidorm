@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingHorizontal="@dimen/spacing_xl"
+    android:paddingTop="@dimen/spacing_lg"
+    android:paddingBottom="@dimen/spacing_xxl">
+
+    <View
+        android:layout_width="36dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="@dimen/spacing_lg"
+        android:background="?attr/colorOutline" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/header_action_filters"
+        android:textAppearance="@style/TextAppearance.FixIt.Title.Large" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="@string/home_empty_filtered_incidents"
+        android:textAppearance="@style/TextAppearance.FixIt.Subtitle"
+        android:visibility="gone" />
+
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/chipGroupSheetStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_md"
+        app:selectionRequired="true"
+        app:singleLine="false"
+        app:singleSelection="true">
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipSheetStatusAll"
+            style="@style/Widget.FixIt.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/status_all" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipSheetStatusPending"
+            style="@style/Widget.FixIt.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/status_pending" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipSheetStatusInReview"
+            style="@style/Widget.FixIt.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/status_in_review" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipSheetStatusAssigned"
+            style="@style/Widget.FixIt.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/status_assigned" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipSheetStatusInProgress"
+            style="@style/Widget.FixIt.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/status_in_progress" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipSheetStatusResolved"
+            style="@style/Widget.FixIt.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/status_resolved" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipSheetStatusRejected"
+            style="@style/Widget.FixIt.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/status_rejected" />
+    </com.google.android.material.chip.ChipGroup>
+
+</LinearLayout>

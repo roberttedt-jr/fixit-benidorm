@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FixItBenidorm" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:fontFamily">@font/inter</item>
+
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.FixIt.Title.Large</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.FixIt.Title.Card</item>
+        <item name="textAppearanceTitleSmall">@style/TextAppearance.FixIt.Title.Section</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.FixIt.Body</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.FixIt.Body</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.FixIt.Caption</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.FixIt.Label</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.FixIt.Caption</item>
+        <item name="textAppearanceLabelSmall">@style/TextAppearance.FixIt.Badge</item>
+
+        <item name="colorPrimary">@color/benidorm_sea_blue_dark</item>
+        <item name="colorOnPrimary">@color/benidorm_on_sea_blue_dark</item>
+        <item name="colorPrimaryContainer">@color/benidorm_sea_container_dark</item>
+        <item name="colorOnPrimaryContainer">@color/benidorm_on_sea_container_dark</item>
+
+        <item name="colorSecondary">@color/benidorm_turquoise_dark</item>
+        <item name="colorOnSecondary">@color/benidorm_on_turquoise_dark</item>
+        <item name="colorSecondaryContainer">@color/benidorm_turquoise_container_dark</item>
+        <item name="colorOnSecondaryContainer">@color/benidorm_on_turquoise_container_dark</item>
+
+        <item name="colorTertiary">@color/benidorm_sunset_orange_dark</item>
+        <item name="colorOnTertiary">@color/benidorm_on_sunset_orange_dark</item>
+        <item name="colorTertiaryContainer">@color/benidorm_sunset_container_dark</item>
+        <item name="colorOnTertiaryContainer">@color/benidorm_on_sunset_container_dark</item>
+
+        <item name="android:colorBackground">@color/benidorm_dark_background</item>
+        <item name="colorOnBackground">@color/benidorm_on_dark_background</item>
+        <item name="colorSurface">@color/benidorm_dark_surface</item>
+        <item name="colorOnSurface">@color/benidorm_on_dark_background</item>
+        <item name="colorSurfaceVariant">@color/benidorm_dark_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/benidorm_on_dark_surface_variant</item>
+        <item name="colorSurfaceContainerLowest">@color/benidorm_dark_background</item>
+        <item name="colorSurfaceContainerLow">@color/benidorm_dark_surface</item>
+        <item name="colorSurfaceContainer">@color/benidorm_dark_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/benidorm_dark_surface_variant</item>
+        <item name="colorSurfaceContainerHighest">@color/benidorm_dark_surface_variant</item>
+
+        <item name="android:statusBarColor">@color/top_app_bar_surface</item>
+    </style>
+</resources>

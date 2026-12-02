@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="top_app_bar_surface">#15222B</color>
+    <color name="top_app_bar_on_surface">#E1E6EB</color>
+    <color name="top_app_bar_divider">#223340</color>
+    <color name="stat_resolved_accent">#6EE7B7</color>
+</resources>
